@@ -1,0 +1,24 @@
+{
+    "name": "form-engine",
+    "version": "1.0.0",
+    "description": "A complete, extensible, plugin-driven form engine for React",
+    "main": "index.ts",
+    "types": "index.ts",
+    "scripts": {
+        "dev": "echo 'Import this package into your React application'",
+        "build": "echo 'Build with your application bundler (Vite, Next.js, etc.)'"
+    },
+    "keywords": [
+        "form",
+        "react",
+        "schema",
+        "validation",
+        "plugin",
+        "extensible"
+    ],
+    "peerDependencies": {
+        "react": "^18.0.0"
+    },
+    "author": "",
+    "license": "MIT"
+}
